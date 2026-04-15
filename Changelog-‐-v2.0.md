@@ -202,3 +202,48 @@ Para melhorar a leitura, a cor foi ajustada para um tom mais escuro.
   </div>
 </section>
 ```
+## CORREÇÃO DE HORÁRIO [Fix #10](https://github.com/gabrieliarpini/uc-09-atualizacao-manutencao-software/issues/10)
+
+Foi identificado um conflito de informações no site, onde em um trecho constava o horário "das 8h às 18h" e em outro "das 9h às 19h".
+
+O horário correto de funcionamento é **das 9h às 19h**, e a informação foi padronizada para evitar confusão aos clientes.
+
+**Problema identificado:**
+- Informações divergentes de horário no site  
+- Possibilidade de clientes aguardarem atendimento fora do horário correto  
+
+**Correção realizada:**
+- Padronização do horário para **9h às 19h** em todos os trechos  
+
+**Código atualizado:**
+```html
+<section id="sobre" class="py-20 px-4 bg-white">
+  <div class="max-w-4xl mx-auto text-center">
+    <h2 class="text-3xl font-extrabold text-yellow-500 mb-6">Quem Somos</h2>
+    <p class="text-gray-700 text-lg leading-relaxed">
+      O Pet Shop Patas Felizes nasceu em 2010 com a missão de oferecer cuidado completo e humanizado
+      para animais de estimação. Nossa equipe é formada por veterinários, tosadores e adestradores
+      apaixonados pelo que fazem.
+    </p>
+    <p class="text-gray-700 text-lg leading-relaxed mt-4 text-black">
+      Acreditamos que cada pet tem uma personalidade única, e por isso oferecemos atendimento
+      personalizado para cada bichinho. Venha nos visitar! Estamos abertos de segunda a sábado,
+      das 9h às 19h.
+    </p>
+  </div>
+</section>
+```
+## CORREÇÃO DE DOMÍNIO DO E-MAIL [Fix #10](https://github.com/gabrieliarpini/uc-09-atualizacao-manutencao-software/issues/10)
+
+O endereço de e-mail exibido no site estava com o domínio incorreto.
+
+**Antes:**  
+`.com.rb`  
+
+**Agora:**  
+`.com.br`
+  
+```html
+<p>contato@patasfelizes.com.br</p>
+```
+## CORREÇÃO DE NÚMERO DE TELEFONE [Fix #11](https://github.com/gabrieliarpini/uc-09-atualizacao-manutencao-software/issues/11)
