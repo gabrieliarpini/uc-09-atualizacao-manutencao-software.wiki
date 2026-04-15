@@ -420,3 +420,34 @@ Foi implementado um sistema de agendamento online diretamente no site, permitind
 
 </form>
 ```
+## IMPLEMENTAR BOTÃO DE WHATSAPP NA TELA [Fix #19](https://github.com/gabrieliarpini/uc-09-atualizacao-manutencao-software/issues/19)
+
+Foi adicionado um botão flutuante do WhatsApp para facilitar o contato direto com o cliente.
+
+## Como funciona
+
+- O botão é um link (`<a>`) que redireciona para o WhatsApp usando a URL `https://wa.me/`  
+- A classe `fixed` mantém o botão fixo na tela, mesmo ao rolar a página  
+- `bottom-5 right-5` posiciona o botão no canto inferior direito  
+- `bg-green-500` define a cor verde padrão do WhatsApp  
+- `hover:bg-green-600` escurece o botão ao passar o mouse  
+- A imagem dentro do botão representa o ícone do WhatsApp  
+
+## Importante
+
+- O número deve estar no formato correto, sem espaços ou caracteres especiais  
+
+**Exemplo correto:**
+```html
+https://wa.me/554832324545
+```
+## CORREÇÃO DO ATRIBUTO LANG [Fix #20](https://github.com/gabrieliarpini/uc-09-atualizacao-manutencao-software/issues/20)
+
+O atributo `lang` da tag `<html>` estava incorreto, o que pode afetar acessibilidade, SEO e interpretação do idioma pelos navegadores.
+
+## Alteração realizada
+
+**Antes:**
+```html
+<html lang="pt">
+```
