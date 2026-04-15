@@ -247,3 +247,27 @@ O endereço de e-mail exibido no site estava com o domínio incorreto.
 <p>contato@patasfelizes.com.br</p>
 ```
 ## CORREÇÃO DE NÚMERO DE TELEFONE [Fix #11](https://github.com/gabrieliarpini/uc-09-atualizacao-manutencao-software/issues/11)
+
+O número de telefone exibido no site estava incorreto, utilizando um valor genérico "(48) 0000-0000", o que pode dificultar o contato dos clientes com o estabelecimento.
+
+Para garantir que os usuários consigam entrar em contato corretamente, o número foi atualizado para o telefone real.
+
+**Antes:**
+```html
+<p>(48) 0000-0000</p>
+```
+```html
+<p>(48) 3232-4545</p>
+```
+
+## CORREÇÃO DE DATA NO RODAPÉ [Fix #12](https://github.com/gabrieliarpini/uc-09-atualizacao-manutencao-software/issues/12)
+
+O ano exibido no rodapé do site estava desatualizado, mostrando "© 2021", o que pode transmitir falta de manutenção do sistema.
+
+O valor foi atualizado para o ano correto.
+
+**Antes:**
+```html
+<footer class="bg-yellow-600 py-6 px-4 text-center">
+  <p class="text-yellow-100 text-sm">© 2021 Patas Felizes Pet Shop. Todos os direitos reservados.</p>
+</footer>
