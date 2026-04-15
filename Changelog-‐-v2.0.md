@@ -1,9 +1,204 @@
-CORREÇÃO DO NOME DO PET SHOP: 
-No header do código fizemos a correção da palavra PatasFelizes, o cliente relatou que o nome do Pet Shop correto seria Patas Felizes separados e não escrito juntos. 
-Linha do código na qual foi corrigido. 
-<span class="text-2xl font-extrabold text-white drop-shadow">Patas Felizes</span>  [Fix: #1](https://github.com/gabrieliarpini/uc-09-atualizacao-manutencao-software/issues/1)
+## CORREÇÃO DO NOME DO PET SHOP [Fix #1](https://github.com/gabrieliarpini/uc-09-atualizacao-manutencao-software/issues/1)
+Ajuste no header para corrigir a escrita do nome.
 
-#2
-#3
+- Antes: **PatasFelizes**  
+- Agora: **Patas Felizes**
+
+Código atualizado:
+```html
+<span class="text-2xl font-extrabold text-white drop-shadow"> Patas Felizes </span>
+```
 
 
+## CORREÇÃO DA PALAVRA PROFISSIONALISMO [Fix #2](https://github.com/gabrieliarpini/uc-09-atualizacao-manutencao-software/issues/2)
+
+Ajuste na section para corrigir erro de escrita no texto.
+
+**Antes:**  
+proficionalismo 
+ 
+**Agora:**  
+profissionalismo  
+
+**Código atualizado:**
+```html
+<p class="text-lg text-gray-500 mb-8 max-w-lg">
+  No Patas Felizes, cuidamos do seu amigo peludo com amor e profissionalismo.
+  Localizado no coração de Florianópolis, atendemos cães, gatos e pequenos animais.
+</p>
+```
+## CORREÇÃO DA PALAVRA CÃES [Fix #3](https://github.com/gabrieliarpini/uc-09-atualizacao-manutencao-software/issues/3)
+
+Ajuste na seção para corrigir erro de escrita no texto.
+
+**Antes:**  
+cãe  
+
+**Agora:**  
+cães  
+
+**Código atualizado:**
+```html
+<p class="text-lg text-gray-500 mb-8 max-w-lg">
+  No Patas Felizes, cuidamos do seu amigo peludo com amor e profissionalismo.
+  Localizado no coração de Florianópolis, atendemos cães, gatos e pequenos animais.
+</p>
+```
+
+## CORREÇÃO DA PALAVRA ADESTRADORES [Fix #4](https://github.com/gabrieliarpini/uc-09-atualizacao-manutencao-software/issues/4)
+
+Ajuste na seção `id="sobre"` para corrigir erro de escrita no texto.
+
+**Antes:**  
+adestradore  
+
+**Agora:**  
+adestradores  
+
+**Código atualizado:**
+```html
+<p class="text-gray-300 text-lg leading-relaxed">
+  O Pet Shop Patas Felizes nasceu em 2010 com a missão de oferecer cuidado completo e humanizado
+  para animais de estimação. Nossa equipe é formada por veterinários, tosadores e adestradores
+  apaixonados pelo que fazem.
+</p>
+```
+## IMPLEMENTAR LOGO [Fix #5](https://github.com/gabrieliarpini/uc-09-atualizacao-manutencao-software/issues/5)
+
+A logo não estava aparecendo no site. Foi realizada a organização das pastas, criando a estrutura `assets/img` para armazenar as imagens e facilitar o acesso pelo sistema.
+
+No header, foi adicionado o caminho correto para exibição da logo.
+
+**Código atualizado:**
+```html
+<div class="flex items-center gap-3">
+  <img src="assets/img/logo-pet.png" alt="Logo Patas Felizes" class="w-12 h-12 rounded-full" />
+  <span class="text-2xl font-extrabold text-white drop-shadow">Patas Felizes</span>
+</div>
+```
+
+## IMPLEMENTAR FOTO DA SEÇÃO PRINCIPAL [Fix #6](https://github.com/gabrieliarpini/uc-09-atualizacao-manutencao-software/issues/6)
+
+A foto do banner foi adicionada para melhorar a aparência visual do site.
+
+Foi implementada na seção principal, criando um espaço responsivo que se adapta a diferentes tamanhos de tela e utilizando a imagem armazenada na pasta `assets/img`.
+
+**Código atualizado:**
+```html
+<section class="bg-yellow-50 py-20 px-4">
+  <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-12">
+    <div class="flex-1 text-center md:text-left">
+      <div class="banner">
+        <img src="assets/img/BANNER.png" alt="banner da empresa" class="w-full h-auto rounded-xl">
+      </div>
+      <a href="#contato"
+        class="bg-yellow-350 text-black font-bold py-3 px-8 rounded-full text-lg hover:bg-yellow-400 transition">
+        Agende sua Visita
+      </a>
+    </div>
+  </div>
+</section>
+```
+## IMPLEMENTAR FOTO DE CLIENTES [Fix #7](https://github.com/gabrieliarpini/uc-09-atualizacao-manutencao-software/issues/7)
+
+As fotos dos clientes foram adicionadas à seção de depoimentos para enriquecer a experiência visual do site e aumentar a credibilidade do Pet Shop.
+
+Cada cliente é representado por um card contendo imagem, comentário e nome.
+
+Para adicionar novos clientes, basta duplicar o bloco de código abaixo, inserir a nova imagem na pasta `assets/img` e atualizar o caminho (`src`), nome e depoimento conforme necessário.
+
+**Código utilizado:**
+```html
+<div class="bg-yellow-50 rounded-2xl p-6 shadow">
+  <img src="assets/img/cliente1.avif" alt="Foto de Ana Lima" class="w-14 h-14 rounded-full mb-4 object-cover" />
+  <p class="text-gray-700 italic mb-4">
+    "Melhor pet shop da cidade! Minha cachorra adora vir aqui."
+  </p>
+  <span class="font-bold text-yellow-600">Ana Lima</span>
+</div> 
+```
+## BOTÃO AGENDAMENTO DE VISITA [Fix #8](https://github.com/gabrieliarpini/uc-09-atualizacao-manutencao-software/issues/8)
+
+O botão de agendamento apresentava baixa legibilidade, pois utilizava fundo amarelo claro com texto também em tom claro, dificultando a leitura.
+
+Para resolver o problema, foi ajustada a combinação de cores, tornando o texto mais contrastante e visível.
+
+**Alteração realizada na classe:**
+
+- Antes:
+`bg-yellow-300 text-yellow-100 font-bold py-3 px-8 rounded-full text-lg hover:bg-yellow-400 transition`
+
+- Agora:
+`bg-yellow-350 text-black font-bold py-3 px-8 rounded-full text-lg hover:bg-yellow-400 transition`
+
+**Explicação das mudanças:**
+
+- `bg-yellow-350`: tom de amarelo um pouco mais intenso que o `yellow-300`, aumentando levemente a saturação do fundo  
+- `text-black`: substitui o amarelo claro por preto, criando alto contraste e melhorando a legibilidade  
+- `hover:bg-yellow-400`: ao passar o mouse, o botão fica ainda mais escuro, destacando a interação  
+- `font-bold`, `py-3 px-8`, `rounded-full`, `text-lg`: mantêm o estilo visual (negrito, espaçamento, bordas arredondadas e tamanho do texto)
+
+**Resultado:**
+- Melhor contraste entre fundo e texto  
+- Maior acessibilidade e leitura facilitada  
+- Aparência mais profissional e destacada
+
+**Código atualizado:**
+```html
+<section class="bg-yellow-50 py-20 px-4">
+  <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-12">
+    <div class="flex-1 text-center md:text-left">
+      <div class="banner">
+        <img src="assets/img/BANNER.png" alt="banner da empresa" class="w-full h-auto rounded-xl">
+      </div>
+      <a href="#contato"
+        class="bg-yellow-350 text-black font-bold py-3 px-8 rounded-full text-lg hover:bg-yellow-400 transition">
+        Agende sua Visita
+      </a>
+    </div>
+  </div>
+</section>
+```
+## MUDAR COR DO TEXTO DA SEÇÃO [Fix #9](https://github.com/gabrieliarpini/uc-09-atualizacao-manutencao-software/issues/9)
+
+O texto da seção "Quem Somos" estava com baixa legibilidade, pois utilizava a cor `text-gray-300`, que é muito clara sobre fundo branco.
+
+Para melhorar a leitura, a cor foi ajustada para um tom mais escuro.
+
+**Alteração realizada:**
+
+- Antes:
+`text-gray-300`
+
+- Agora:
+`text-gray-700`
+
+**Explicação da mudança:**
+
+- `text-gray-300`: cinza claro, com pouco contraste em fundo branco  
+- `text-gray-700`: cinza mais escuro, aumentando o contraste e facilitando a leitura  
+- A alteração melhora a acessibilidade e deixa o conteúdo mais confortável para o usuário  
+
+**Resultado:**
+- Melhor legibilidade  
+- Maior contraste entre texto e fundo  
+- Aparência mais profissional  
+
+**Código atualizado:**
+```html
+<section id="sobre" class="py-20 px-4 bg-white">
+  <div class="max-w-4xl mx-auto text-center">
+    <h2 class="text-3xl font-extrabold text-yellow-500 mb-6">Quem Somos</h2>
+    <p class="text-gray-700 text-lg leading-relaxed">
+      O Pet Shop Patas Felizes nasceu em 2010 com a missão de oferecer cuidado completo e humanizado
+      para animais de estimação. Nossa equipe é formada por veterinários, tosadores e adestradores
+      apaixonados pelo que fazem.
+    </p>
+    <p class="text-gray-700 text-lg leading-relaxed mt-4 text-black">
+      Acreditamos que cada pet tem uma personalidade única, e por isso oferecemos atendimento
+      personalizado para cada bichinho. Venha nos visitar! Estamos abertos de segunda a sábado,
+      das 9h às 19h.
+    </p>
+  </div>
+</section>
+```
