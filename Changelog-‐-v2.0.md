@@ -359,3 +359,64 @@ Foi realizado um ajuste no layout utilizando classes do Tailwind para tornar o m
 ```html
 <ul class="flex gap-6 text-white font-semibold text-sm">
 ```
+## IMPLEMENTAR GALERIA DE PETS ATENDIDOS [Fix #17](https://github.com/gabrieliarpini/uc-09-atualizacao-manutencao-software/issues/17)
+
+Foi criada uma galeria para exibir fotos de pets já atendidos pelo Pet Shop, tornando o site mais visual e aumentando a confiança dos clientes.
+
+## Como foi implementado
+
+- Criação de uma nova seção com `id="pets atendidos"`  
+- Uso de layout em grade (`grid`) para organizar os cards  
+- Cada pet é exibido em um card com imagem, nome e serviço realizado  
+- Imagens carregadas da pasta `assets/img`  
+
+## Código (resumido)
+
+```html
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+  <div class="bg-yellow-50 p-6 rounded-2xl shadow">
+    <img src="assets/img/pet1.jpg">
+    <h3>Thor</h3>
+    <p>Banho e tosa</p>
+  </div>
+
+  <!-- outros pets seguem o mesmo padrão -->
+
+</div>
+```
+
+## SISTEMA DE AGENDAMENTO [Fix #18](https://github.com/gabrieliarpini/uc-09-atualizacao-manutencao-software/issues/18)
+
+Foi implementado um sistema de agendamento online diretamente no site, permitindo que o cliente escolha o serviço, data e horário sem precisar entrar em contato manualmente.
+
+## Como foi implementado
+
+- Substituição do formulário simples de contato por um formulário de agendamento  
+- Adição de novos campos:
+  - Serviço (`select`)  
+  - Data (`input type="date"`)  
+  - Horário (`input type="time"`)  
+- Manutenção dos campos de nome, e-mail e mensagem  
+- Integração com o JavaScript para envio via WhatsApp  
+
+## Código (resumido)
+
+```html
+<form id="formContato">
+
+  <input type="text" id="nome">
+  <input type="email" id="email">
+
+  <select id="servico">
+    <option>Banho e Tosa</option>
+    <option>Consulta Veterinária</option>
+  </select>
+
+  <input type="date" id="data">
+  <input type="time" id="hora">
+
+  <button type="submit">Agendar</button>
+
+</form>
+```
