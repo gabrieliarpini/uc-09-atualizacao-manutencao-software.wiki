@@ -271,3 +271,91 @@ O valor foi atualizado para o ano correto.
 <footer class="bg-yellow-600 py-6 px-4 text-center">
   <p class="text-yellow-100 text-sm">© 2021 Patas Felizes Pet Shop. Todos os direitos reservados.</p>
 </footer>
+```
+
+## CRIAR MENSAGEM DE ERRO OU SUCESSO [Fix #13](https://github.com/gabrieliarpini/uc-09-atualizacao-manutencao-software/issues/13)
+
+Ao enviar o formulário, não havia nenhum retorno para o usuário, o que causava a impressão de que o sistema não estava funcionando.
+
+Foi implementada validação no JavaScript e mensagens de feedback para informar se há erro ou se o envio foi realizado corretamente.
+
+## Alterações realizadas
+
+- Validação de campos obrigatórios  
+- Validação de formato de e-mail  
+- Exibição de mensagens de erro com `alert()`  
+- Abertura do WhatsApp com os dados preenchidos  
+- Limpeza do formulário após envio  
+
+## Código adicionado/alterado (resumido)
+
+```javascript
+// Validação de campos obrigatórios
+if (!nome || !email || !servico || !data || !hora) {
+  alert('Preencha todos os campos!');
+  return;
+}
+
+// Validação de e-mail
+const emailValido = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+if (!emailValido.test(email)) {
+  alert('Digite um e-mail válido!');
+  return;
+}
+
+// Abertura do WhatsApp com mensagem
+window.open(url, '_blank');
+
+// Limpar formulário após envio
+form.reset();
+
+```
+
+## IMPLEMENTAR GRADE DE SERVIÇOS [Fix #15](https://github.com/gabrieliarpini/uc-09-atualizacao-manutencao-software/issues/15)
+
+Foi implementada uma grade de serviços na seção "Nossos Serviços", exibindo as principais opções oferecidas pelo Pet Shop.
+
+## Serviços adicionados
+
+- Banho e Tosa  
+- Consulta Veterinária  
+- Hotel para Pets  
+- Adestramento  
+- Loja de Produtos  
+- Vacinação  
+
+## Código (resumido)
+
+```html
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+  <div class="bg-white p-6 rounded-2xl shadow">
+    <h3>Banho e Tosa</h3>
+  </div>
+
+  <div class="bg-white p-6 rounded-2xl shadow">
+    <h3>Consulta Veterinária</h3>
+  </div>
+
+  <!-- outros cards seguem o mesmo padrão -->
+
+</div>
+```
+
+## MENU DE NAVEGAÇÃO [Fix #16](https://github.com/gabrieliarpini/uc-09-atualizacao-manutencao-software/issues/16)
+
+Ao acessar o site em dispositivos móveis, o menu de navegação não se adaptava corretamente, fazendo com que os itens ficassem comprimidos ou saíssem da tela.
+
+Foi realizado um ajuste no layout utilizando classes do Tailwind para tornar o menu mais responsivo.
+
+## Alterações realizadas
+
+- Adicionado `flex-wrap` para permitir quebra de linha no menu  
+- Reduzido o espaçamento com `gap-4` para melhor encaixe em telas menores  
+- Adicionado `justify-center` no mobile para centralizar os itens  
+- Mantido `md:justify-end` para alinhar à direita em telas maiores  
+
+## Antes
+```html
+<ul class="flex gap-6 text-white font-semibold text-sm">
+```
